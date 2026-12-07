@@ -1,0 +1,3 @@
+# pyodide-loader-notes
+
+Companion code for the blog post [Abusing Pyodide to Deploy Medusa Python Agents Inside Node Processes](https://askar.so/blogs/abusing-pyodide-to-deploy-medusa-python-agents-inside-node-processes/). Each `pyodide-loader-0X` directory is one step in the walkthrough, holding a small TypeScript loader and the Dockerfile that builds and runs it, progressing from booting Pyodide inside a Node process and running Python, to making outbound requests from Python, to mounting the host filesystem into the Pyodide runtime, and finally to fetching and executing a remote Medusa Python agent entirely in memory. The lab IP addresses in the samples are placeholders for your own test infrastructure. This code is published for security research and education only.
